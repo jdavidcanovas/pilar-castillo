@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>ALTE Psicología — Psicoterapia en Madrid y online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ALTE Psicología — Psicoterapia presencial en Madrid y online para adultos, parejas y adolescentes. Vínculos, apego y relaciones.">
+<link rel="icon" type="image/png" href="assets/logo-01-cropped.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* --- Page-specific overrides for hash routing --- */
+  html, body { scroll-behavior: auto; }
+  /* SVG icons inherit color via currentColor */
+  .ico { display: inline-block; vertical-align: middle; color: var(--alte-deep-green); }
+  .ico svg { width: 100%; height: 100%; display: block; }
+
+  /* Photo placeholders (no React image-slot) */
+  .photo {
+    background: var(--alte-soft-green-20);
+    border: 1px dashed rgba(0, 65, 75, 0.25);
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--alte-deep-green-70);
+    text-align: center; padding: 24px;
+    font-family: var(--font-body); font-size: 13px; line-height: 1.5;
+  }
+
+  /* Forms — checkbox/radio "on" state when [data-on="true"] */
+  .check-box[data-on="true"] { background: var(--alte-deep-green); }
+  .check-box[data-on="true"] .check-tick { display: block; }
+  .check-box .check-tick { display: none; }
+  .radio-dot[data-on="true"] { background: var(--alte-deep-green); }
+  .radio-dot[data-on="true"] .radio-fill { display: block; }
+  .radio-dot .radio-fill { display: none; }
+
+  /* FAQ */
+  .faq-item .faq-toggle svg { transition: transform 220ms var(--ease-out); }
+  .faq-item.open .faq-toggle svg { transform: rotate(45deg); }
+</style>
+</head>
+<body>
+
+<!-- =====================  HEADER  ===================== -->
+<header class="header">
+  <div class="container header-inner">
+    <a class="header-logo" href="#inicio" data-route="inicio">
+      <img src="assets/logo-06-cropped.png" alt="ALTE Psicología" style="height:42px;width:auto;display:block;">
+    </a>
+    <nav class="header-nav">
+      <a class="nav-link" href="#inicio" data-route="inicio">Inicio</a>
+      <a class="nav-link" href="#sobre-mi" data-route="sobre-mi">Sobre mí</a>
+      <a class="nav-link" href="#servicios" data-route="servicios">Servicios</a>
+      <a class="nav-link" href="#blog" data-route="blog">Blog</a>
+      <a class="nav-link" href="#contacto" data-route="contacto">Contacto</a>
+      <span class="nav-cta">
+        <a class="btn btn-primary" href="#contacto" data-route="contacto">Reservar sesión</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main class="site-root">
+
+<!-- =====================  INICIO  ===================== -->
+<div id="inicio" class="page" data-screen-label="01 Inicio">
+
+  <!-- HERO -->
+  <section class="section section-beige" style="position:relative;overflow:hidden;padding-top:clamp(80px,8vw,120px);padding-bottom:clamp(96px,10vw,160px);">
+    <div class="hero-arch-bg"></div>
+    <div class="container" style="position:relative;max-width:1080px;">
+      <div style="text-align:center;max-width:880px;margin:0 auto;">
+        <div class="eyebrow no-rule">ALTE Psicología · Vínculos, apego y relaciones</div>
+        <h1 class="h1-display" style="margin-top:24px;">
+          Identifica la <span class="accent">raíz</span> de lo que te ocurre en un <em>espacio cuidado</em>, para que te sientas acompañado y seguro.
+        </h1>
+        <p class="text-lede" style="margin-top:28px;max-width:640px;margin-left:auto;margin-right:auto;color:var(--alte-ink);">
+          Psicoterapia presencial en Madrid y online para adultos, parejas y adolescentes.
+        </p>
+        <div style="margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <a class="btn btn-primary btn-large" href="#contacto" data-route="contacto">Reservar sesión</a>
+          <a class="btn btn-ghost btn-large" href="#sobre-mi" data-route="sobre-mi">Conoce a Pilar →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO + OBJETIVOS -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="grid-2" style="gap:64px;align-items:start;">
+        <div>
+          <div class="eyebrow">El planteamiento</div>
+          <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;margin-top:18px;line-height:1.14;letter-spacing:-0.012em;">
+            Es probable que llegues aquí porque notas que algo no encaja.
+          </h2>
+          <div class="stack-4" style="margin-top:22px;font-size:17px;line-height:1.7;color:var(--alte-ink);">
+            <p>Tal vez tus reacciones te pesan más de lo que puedes manejar. O sientes que te alejas de quienes te importan. O te descubres repitiendo los mismos conflictos sin entender del todo por qué.</p>
+            <p><strong>Es normal. Y no, no tienes que poder con todo tú solo.</strong></p>
+            <p>En ALTE Psicología, te acompañamos a entenderlo y ordenarlo. Trabajamos desde un modelo integrador para que observes tu sistema completo: tus raíces y tus vínculos actuales. Vamos paso a paso. Sin juicios. Y con claridad.</p>
+          </div>
+        </div>
+        <div>
+          <div style="background:var(--alte-soft-green-20);border:1px solid var(--border-hair);border-radius:4px;padding:36px 38px;">
+            <div class="eyebrow">A través del proceso, lograrás</div>
+            <ul style="list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:14px;">
+              <li style="display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--alte-ink);"><span style="margin-top:6px;width:14px;height:7px;border-top:1.5px solid var(--alte-yellow);border-left:1.5px solid var(--alte-yellow);border-right:1.5px solid var(--alte-yellow);border-radius:14px 14px 0 0;flex-shrink:0;"></span><span>Identificar la raíz de esos patrones que se repiten en tu día a día.</span></li>
+              <li style="display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--alte-ink);"><span style="margin-top:6px;width:14px;height:7px;border-top:1.5px solid var(--alte-yellow);border-left:1.5px solid var(--alte-yellow);border-right:1.5px solid var(--alte-yellow);border-radius:14px 14px 0 0;flex-shrink:0;"></span><span>Explorar herramientas para expresar lo que necesitas con mayor seguridad.</span></li>
+              <li style="display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--alte-ink);"><span style="margin-top:6px;width:14px;height:7px;border-top:1.5px solid var(--alte-yellow);border-left:1.5px solid var(--alte-yellow);border-right:1.5px solid var(--alte-yellow);border-radius:14px 14px 0 0;flex-shrink:0;"></span><span>Comprender cómo tu historia familiar influye en tus reacciones actuales.</span></li>
+              <li style="display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--alte-ink);"><span style="margin-top:6px;width:14px;height:7px;border-top:1.5px solid var(--alte-yellow);border-left:1.5px solid var(--alte-yellow);border-right:1.5px solid var(--alte-yellow);border-radius:14px 14px 0 0;flex-shrink:0;"></span><span>Analizar tus relaciones para construir vínculos basados en la honestidad.</span></li>
+              <li style="display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--alte-ink);"><span style="margin-top:6px;width:14px;height:7px;border-top:1.5px solid var(--alte-yellow);border-left:1.5px solid var(--alte-yellow);border-right:1.5px solid var(--alte-yellow);border-radius:14px 14px 0 0;flex-shrink:0;"></span><span>Transitar momentos de cambio o ruptura con un acompañamiento profesional sólido.</span></li>
+              <li style="display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--alte-ink);"><span style="margin-top:6px;width:14px;height:7px;border-top:1.5px solid var(--alte-yellow);border-left:1.5px solid var(--alte-yellow);border-right:1.5px solid var(--alte-yellow);border-radius:14px 14px 0 0;flex-shrink:0;"></span><span>Ganar perspectiva en medio de una crisis vital o una etapa de confusión.</span></li>
+              <li style="display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--alte-ink);"><span style="margin-top:6px;width:14px;height:7px;border-top:1.5px solid var(--alte-yellow);border-left:1.5px solid var(--alte-yellow);border-right:1.5px solid var(--alte-yellow);border-radius:14px 14px 0 0;flex-shrink:0;"></span><span>Sentirte escuchado en un espacio de absoluta transparencia y calma.</span></li>
+              <li style="display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;color:var(--alte-ink);"><span style="margin-top:6px;width:14px;height:7px;border-top:1.5px solid var(--alte-yellow);border-left:1.5px solid var(--alte-yellow);border-right:1.5px solid var(--alte-yellow);border-radius:14px 14px 0 0;flex-shrink:0;"></span><span>Evaluar tus decisiones para que estén más alineadas con quien eres hoy.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-beige">
+    <div class="container">
+      <div class="section-title" style="margin-bottom:32px;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">Servicios</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Lo que trabajamos contigo</h2>
+        <p class="section-lede" style="margin-top:16px;">No nos quedamos en el síntoma superficial. Buscamos comprender la raíz de tu historia y tus vínculos.</p>
+      </div>
+      <div class="grid-2" style="margin-top:32px;">
+        <div class="card" style="padding:32px 34px;">
+          <span class="ico" style="width:28px;height:28px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/></svg></span>
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);margin-top:16px;line-height:1.22;">Dinámicas relacionales y de pareja</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">A veces una relación se convierte en un lugar de desgaste. No porque "no haya amor", sino porque hay conflictos que se repiten, situaciones de dependencia… Trabajamos para que entiendas qué está pasando y para que tus vínculos dejen de ser un lugar de desgaste.</p>
+          <div style="margin-top:20px;"><a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a></div>
+        </div>
+        <div class="card" style="padding:32px 34px;">
+          <span class="ico" style="width:28px;height:28px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 V14 M12 14 L8 19 M12 14 L16 19"/></svg></span>
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);margin-top:16px;line-height:1.22;">Historia, raíces y vínculos del pasado</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Nadie empieza de cero. Exploramos tu historia para ver qué mandatos y roles has heredado y cómo pueden estar condicionándote hoy. El foco está en comprender de dónde vienes para que puedas elegir quién quieres ser ahora.</p>
+          <div style="margin-top:20px;"><a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a></div>
+        </div>
+        <div class="card" style="padding:32px 34px;">
+          <span class="ico" style="width:28px;height:28px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 Q6 8 9 12 T15 12 T21 12"/></svg></span>
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);margin-top:16px;line-height:1.22;">Procesos de cambio y crisis vitales</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Hay etapas y cambios que remueven todo: transiciones, rupturas, pérdidas, decisiones grandes. Te acompañamos en este momento, devolviéndote la seguridad para poder avanzar.</p>
+          <div style="margin-top:20px;"><a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a></div>
+        </div>
+        <div class="card" style="padding:32px 34px;">
+          <span class="ico" style="width:28px;height:28px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 C7 8 11 8 12 12 C13 16 17 16 19 12"/></svg></span>
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);margin-top:16px;line-height:1.22;">Nutrición y relación con la alimentación</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Ofrecemos un servicio de nutrición dentro de nuestro enfoque integral, para acompañarte también en tu relación con la alimentación. Un abordaje multidisciplinar.</p>
+          <div style="margin-top:20px;"><a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILAR TEASER -->
+  <section class="section section-paper">
+    <div class="container">
+      <div class="grid-2" style="gap:56px;align-items:center;">
+        <div class="photo" style="aspect-ratio:5/6;">Foto de Pilar en consulta — luz natural, gesto tranquilo</div>
+        <div>
+          <div class="eyebrow">Encantada de conocerte</div>
+          <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;margin-top:16px;line-height:1.14;letter-spacing:-0.012em;">
+            Soy <em>Pilar</em>, psicóloga y fundadora de <span style="white-space:nowrap;">ALTE Psicología.</span>
+          </h2>
+          <div class="stack-4" style="margin-top:22px;font-size:17px;line-height:1.7;color:var(--alte-ink);">
+            <p>Creé este centro con una idea muy clara: que la terapia sea un lugar donde te sientas seguro, comprendido y acompañado de verdad.</p>
+            <p>Mi enfoque combina la mirada sistémica, el trabajo con el estilo de apego y herramientas cognitivo-conductuales para ofrecerte una comprensión profunda de lo que te ocurre.</p>
+            <p>Creo firmemente en estar <em>"en el lugar adecuado en el momento adecuado"</em>, y he diseñado ALTE como ese lugar donde puedas parar, comprender y avanzar cuando llegue tu momento.</p>
+          </div>
+          <div style="margin-top:28px;"><a class="btn btn-secondary" href="#sobre-mi" data-route="sobre-mi">Conóceme más</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-title text-center" style="margin-bottom:32px;max-width:60ch;margin-left:auto;margin-right:auto;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">¿Empezamos?</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Estos son los pasos para comenzar tu proceso terapéutico en ALTE</h2>
+      </div>
+      <div class="steps" style="margin-top:48px;">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Escríbenos</h3>
+          <p>Rellena el formulario o escríbenos por WhatsApp para resolver tus dudas y recibir la información que necesites.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Aclaramos y organizamos la cita</h3>
+          <p>Te explicamos cómo trabajamos, resolvemos cualquier inquietud y acordamos disponibilidad y formato (online o presencial en Madrid).</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Primera sesión</h3>
+          <p>Nos vemos en consulta para explorar qué te trae aquí, cuáles son tus objetivos y acordar el plan de trabajo conjunto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section-beige">
+    <div class="container">
+      <div class="section-title text-center" style="margin-bottom:32px;max-width:60ch;margin-left:auto;margin-right:auto;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">Pacientes</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Lo que cuentan quienes ya han caminado por aquí</h2>
+      </div>
+      <div class="grid-3" style="margin-top:36px;">
+        <div class="testimonial">
+          <div class="arch-flag"></div>
+          <p class="quote">"Llegué pensando que era ansiedad. Salí entendiendo de dónde venía y qué patrón llevaba años repitiendo."</p>
+          <div class="who">— M. — terapia individual</div>
+        </div>
+        <div class="testimonial">
+          <div class="arch-flag"></div>
+          <p class="quote">"Pilar acompaña sin prisa y sin juicios. Por primera vez en mi vida sentí que la terapia era un espacio mío."</p>
+          <div class="who">— L. — terapia de pareja</div>
+        </div>
+        <div class="testimonial">
+          <div class="arch-flag"></div>
+          <p class="quote">"Hablar de mi historia familiar me daba pereza. Aquí descubrí que era exactamente lo que necesitaba."</p>
+          <div class="who">— J. — terapia individual</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-cream">
+    <div class="container container-narrow">
+      <div class="section-title" style="margin-bottom:32px;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">Dudas frecuentes</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Preguntas que nos llegan a menudo</h2>
+      </div>
+      <div style="margin-top:16px;" data-faq>
+        <div class="faq-item">
+          <div class="faq-q"><span>¿Qué diferencia a ALTE de una terapia psicológica convencional?</span><span class="faq-toggle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M12 5 V19"/></svg></span></div>
+          <div class="faq-a"><p style="padding-right:32px;">En ALTE no nos quedamos en el síntoma superficial. Utilizamos una mirada integradora que identifica el origen de tu historia familiar y tus estilos de apego para entender la raíz del nudo. Buscamos una comprensión profunda de tu sistema.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>¿Cómo me ayuda entender mi estilo de apego en mi vida diaria?</span><span class="faq-toggle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M12 5 V19"/></svg></span></div>
+          <div class="faq-a"><p style="padding-right:32px;">Entender tu estilo de apego te permite reconocer tus necesidades emocionales y cómo te posicionas ante los demás. Esto te aporta una gran claridad para manejar la inseguridad, poner límites y construir relaciones más equilibradas y honestas.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>¿Cómo sé si necesito terapia individual o de pareja?</span><span class="faq-toggle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M12 5 V19"/></svg></span></div>
+          <div class="faq-a"><p style="padding-right:32px;">Si el malestar que sientes está muy localizado en la dinámica con el otro, la terapia de pareja es adecuada. Si sientes que tus bloqueos te afectan a ti principalmente, aunque se reflejen en tus vínculos, el proceso individual suele ser el mejor punto de partida.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>¿Qué pasa si no sé exactamente cuál es mi problema?</span><span class="faq-toggle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M12 5 V19"/></svg></span></div>
+          <div class="faq-a"><p style="padding-right:32px;">Es lo más común. Muchos pacientes llegan sintiendo solo un agotamiento emocional o una confusión general. Nuestra labor es precisamente ayudarte a poner palabras a ese malestar e identificar qué dinámicas lo están manteniendo.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="section section-deep" style="text-align:center;">
+    <div class="container container-narrow">
+      <div style="width:64px;height:32px;background:var(--alte-yellow);border-radius:64px 64px 0 0;margin:0 auto 28px;"></div>
+      <div class="eyebrow" style="color:var(--alte-yellow);">¿Hablamos?</div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(34px,4vw,48px);font-weight:400;margin-top:18px;line-height:1.14;letter-spacing:-0.012em;color:var(--alte-off-white);">
+        Si sientes que este es tu momento para empezar a entender tu historia, te acompañamos de forma honesta y directa.
+      </h2>
+      <div style="margin-top:36px;"><a class="btn btn-inverse btn-large" href="#contacto" data-route="contacto">Reservar sesión</a></div>
+    </div>
+  </section>
+
+</div>
+<!-- /INICIO -->
+
+
+<!-- =====================  SOBRE MÍ  ===================== -->
+<div id="sobre-mi" class="page" data-screen-label="02 Sobre mí">
+
+  <section class="section section-beige" style="position:relative;overflow:hidden;">
+    <div class="hero-arch-bg soft"></div>
+    <div class="container" style="position:relative;">
+      <div class="grid-2" style="gap:56px;align-items:center;">
+        <div>
+          <div class="eyebrow no-rule">Sobre mí · Pilar Castillo</div>
+          <h1 class="h1-display" style="margin-top:22px;">
+            Un espacio para entender tu <em>historia</em> y trabajar tus <span class="accent">vínculos</span>.
+          </h1>
+          <p class="text-lede" style="margin-top:26px;color:var(--alte-ink);">
+            Llegar a terapia no siempre ocurre en una crisis. A veces es una etapa de transición, una relación que se atasca, una ansiedad que aparece sin aviso, o un cansancio que se acumula. Y otras veces es simplemente curiosidad: "quiero entenderme mejor".
+          </p>
+        </div>
+        <div><div class="photo" style="aspect-ratio:4/5;">Retrato de Pilar — luz natural, ambiente cálido</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cream">
+    <div class="container container-narrow stack-5">
+      <p style="font-family:var(--font-display);font-size:clamp(24px,2.4vw,30px);line-height:1.32;color:var(--alte-deep-green);font-weight:400;letter-spacing:-0.01em;text-wrap:balance;">
+        En ALTE te ofrecemos un espacio donde hablar con tranquilidad y sin prisa.
+      </p>
+      <p style="font-size:18px;line-height:1.7;color:var(--alte-ink);">
+        Un lugar para entender qué te pasa, qué necesitas y qué te está costando sostener. Y lo hacemos desde una perspectiva relacional; miramos contigo tu recorrido, tus aprendizajes y tu estilo de apego para comprender qué dinámicas se repiten y qué necesidades hay debajo.
+      </p>
+      <p style="font-size:18px;line-height:1.7;color:var(--alte-ink);">
+        Con esa claridad, el trabajo se vuelve más sencillo: ir probando cambios pequeños pero consistentes, ampliar tu manera de responder y construir relaciones más seguras, empezando por la relación contigo. No es un proceso lineal (habrá momentos de desorden), pero es el camino para construir una base sólida y un bienestar emocional.
+      </p>
+      <p style="font-size:18px;line-height:1.7;color:var(--alte-ink);font-style:italic;">
+        Nuestra experiencia representa la capacidad aprendida de identificar patrones y acompañarte a transitarlos con seguridad.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-paper">
+    <div class="container">
+      <div class="grid-2" style="gap:64px;align-items:start;">
+        <div>
+          <div class="eyebrow">¡Hola! Soy Pilar.</div>
+          <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;margin-top:18px;line-height:1.14;letter-spacing:-0.012em;color:var(--alte-deep-green);">
+            Psicóloga general sanitaria y fundadora de ALTE.
+          </h2>
+          <div class="stack-4" style="margin-top:22px;font-size:17px;line-height:1.7;color:var(--alte-ink);">
+            <p>Creé este centro con una idea muy clara: que la terapia sea un lugar donde te sientas seguro, comprendido y acompañado de verdad.</p>
+            <p>A través de mi formación, descubrí algo importante: por mucha formación que tenga un profesional, si no existe un <em>vínculo seguro, real y genuino</em>, el avance no sucede.</p>
+            <p>Eso fue lo que me llevó a fundar este centro en Madrid. Un lugar que diseñé personalmente con colores claros y serenos para que, desde que cruces la puerta, sientas que has llegado a ese espacio de calma que tanto tiempo llevabas buscando.</p>
+          </div>
+        </div>
+        <div class="card card-soft" style="padding:36px;position:relative;overflow:hidden;">
+          <div style="position:absolute;top:-40px;right:-40px;width:140px;height:70px;background:var(--alte-yellow);border-radius:140px 140px 0 0;opacity:0.45;"></div>
+          <div class="eyebrow">El paraguas amarillo</div>
+          <p style="font-family:var(--font-display);font-size:23px;line-height:1.32;color:var(--alte-deep-green);margin-top:16px;font-style:italic;font-weight:400;">
+            Hay un símbolo que me gusta especialmente para hablar de todo esto: el paraguas amarillo de Cómo conocí a vuestra madre, una metáfora sobre la importancia de estar en el lugar adecuado, en el momento adecuado.
+          </p>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:18px;">
+            A veces no podemos elegir cuándo llega ese momento… pero, de pronto, nos encontramos ahí: en el lugar y el momento justos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-title" style="margin-bottom:32px;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">Formación y trayectoria</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Entiendo la psicología como un aprendizaje continuo.</h2>
+      </div>
+      <div class="grid-2" style="margin-top:24px;gap:16px;">
+        <div class="card" style="background:var(--alte-off-white);padding:26px 30px;">
+          <div style="display:flex;gap:14px;align-items:flex-start;">
+            <span style="font-family:var(--font-alt);font-size:13px;font-weight:500;color:var(--alte-deep-green-70);letter-spacing:0.08em;padding-top:4px;">01</span>
+            <div>
+              <h3 style="font-family:var(--font-display);font-size:20px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Grado en Psicología</h3>
+              <p style="font-size:14px;line-height:1.6;color:var(--fg-muted);margin-top:8px;">Universidad Francisco de Vitoria</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="background:var(--alte-off-white);padding:26px 30px;">
+          <div style="display:flex;gap:14px;align-items:flex-start;">
+            <span style="font-family:var(--font-alt);font-size:13px;font-weight:500;color:var(--alte-deep-green-70);letter-spacing:0.08em;padding-top:4px;">02</span>
+            <div>
+              <h3 style="font-family:var(--font-display);font-size:20px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Máster en Psicología General Sanitaria</h3>
+              <p style="font-size:14px;line-height:1.6;color:var(--fg-muted);margin-top:8px;">Universidad Pontificia Comillas</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="background:var(--alte-off-white);padding:26px 30px;">
+          <div style="display:flex;gap:14px;align-items:flex-start;">
+            <span style="font-family:var(--font-alt);font-size:13px;font-weight:500;color:var(--alte-deep-green-70);letter-spacing:0.08em;padding-top:4px;">03</span>
+            <div>
+              <h3 style="font-family:var(--font-display);font-size:20px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Máster en Terapia Familiar Sistémica</h3>
+              <p style="font-size:14px;line-height:1.6;color:var(--fg-muted);margin-top:8px;">Universidad Pontificia Comillas · Especialización en vínculos, dinámicas y contextos relacionales</p>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="background:var(--alte-off-white);padding:26px 30px;">
+          <div style="display:flex;gap:14px;align-items:flex-start;">
+            <span style="font-family:var(--font-alt);font-size:13px;font-weight:500;color:var(--alte-deep-green-70);letter-spacing:0.08em;padding-top:4px;">04</span>
+            <div>
+              <h3 style="font-family:var(--font-display);font-size:20px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Especialización en Trauma y Apego</h3>
+              <p style="font-size:14px;line-height:1.6;color:var(--fg-muted);margin-top:8px;">Instituto NB Psicología · Cómo las experiencias de la infancia influyen en el adulto</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-beige">
+    <div class="container">
+      <div class="section-title" style="margin-bottom:32px;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">Experiencia clínica</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Nuestra base clínica es sólida — nos permite abordar tu caso con una mirada experta.</h2>
+      </div>
+      <div class="grid-3" style="margin-top:28px;">
+        <div class="card" style="padding:30px;">
+          <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Especialista en Trastornos de la Conducta Alimentaria</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">3 años de experiencia en el centro ADALMED, trabajando con casos complejos de adolescentes, adultos y familias.</p>
+        </div>
+        <div class="card" style="padding:30px;">
+          <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Terapeuta de Adultos y Pareja</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Acompañamiento en crisis de identidad, rupturas, duelos y dificultades en las relaciones interpersonales en consulta privada.</p>
+        </div>
+        <div class="card" style="padding:30px;">
+          <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Más de 400 pacientes atendidos</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Una experiencia que me ha enseñado a identificar patrones y puntos clave de cada situación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-deep" style="text-align:center;">
+    <div class="container container-narrow">
+      <div class="eyebrow" style="color:var(--alte-yellow);">¿Empezamos?</div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(30px,3.6vw,44px);font-weight:400;margin-top:18px;line-height:1.22;color:var(--alte-off-white);letter-spacing:-0.01em;">
+        Si estas palabras han resonado contigo, quizás es porque estás en el lugar adecuado. No te prometo que el camino será fácil, pero te aseguro que no lo caminarás a solas.
+      </h2>
+      <div style="margin-top:32px;"><a class="btn btn-inverse btn-large" href="#contacto" data-route="contacto">Reservar sesión</a></div>
+      <p style="margin-top:28px;font-style:italic;color:rgba(251,249,246,0.7);font-family:var(--font-display);font-size:18px;">
+        El cambio empieza cuando te permites ser escuchado en el lugar correcto.
+      </p>
+    </div>
+  </section>
+
+</div>
+<!-- /SOBRE MÍ -->
+
+
+<!-- =====================  SERVICIOS  ===================== -->
+<div id="servicios" class="page" data-screen-label="03 Servicios">
+
+  <section class="section section-beige" style="position:relative;overflow:hidden;">
+    <div class="hero-arch-bg"></div>
+    <div class="container" style="position:relative;text-align:center;max-width:880px;margin:0 auto;">
+      <div class="eyebrow no-rule">Servicios</div>
+      <h1 class="h1-display" style="margin-top:22px;">
+        Acompañamiento terapéutico para <em>entender</em> lo que te pasa.
+      </h1>
+      <p class="text-lede" style="margin-top:26px;max-width:640px;margin-left:auto;margin-right:auto;color:var(--alte-ink);">
+        Es frustrante darte cuenta de que, a pesar de haber leído, reflexionado o probado otros enfoques, te encuentras atrapado en las mismas reacciones de siempre. Te acompañamos a identificar esos patrones que te quitan la calma para buscar juntos una forma de estar mejor.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-title" style="margin-bottom:32px;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">¿Cómo trabajamos contigo?</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Una metodología que combina tres pilares fundamentales.</h2>
+        <p class="section-lede" style="margin-top:16px;">En vez de aplicar una única técnica, integramos distintas herramientas y tratamos de entender tu historia completa, tus vínculos, tu contexto y lo que te pasa ahora.</p>
+      </div>
+      <div class="grid-3" style="margin-top:32px;">
+        <div class="card" style="padding:32px;background:var(--alte-off-white);">
+          <span style="font-family:var(--font-alt);font-size:13px;font-weight:500;letter-spacing:0.08em;color:var(--alte-deep-green-70);">01</span>
+          <div style="margin-top:14px;color:var(--alte-deep-green);"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 Q4 6 12 6 Q20 6 20 16"/></svg></div>
+          <h3 style="font-family:var(--font-display);font-size:22px;font-weight:500;color:var(--alte-deep-green);margin-top:16px;line-height:1.22;">Miramos tu sistema</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Exploramos cómo te relacionas con tu entorno (pareja, familia, amigos, trabajo) y qué roles sueles ocupar.</p>
+        </div>
+        <div class="card" style="padding:32px;background:var(--alte-off-white);">
+          <span style="font-family:var(--font-alt);font-size:13px;font-weight:500;letter-spacing:0.08em;color:var(--alte-deep-green-70);">02</span>
+          <div style="margin-top:14px;color:var(--alte-deep-green);"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18 Q4 8 12 8 Q20 8 20 18"/></svg></div>
+          <h3 style="font-family:var(--font-display);font-size:22px;font-weight:500;color:var(--alte-deep-green);margin-top:16px;line-height:1.22;">Revisamos tus vínculos y tu estilo de apego</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Trabajamos para entender tus primeras relaciones y cómo marcaron tu forma de vincularte, tus miedos y tus expectativas.</p>
+        </div>
+        <div class="card" style="padding:32px;background:var(--alte-off-white);">
+          <span style="font-family:var(--font-alt);font-size:13px;font-weight:500;letter-spacing:0.08em;color:var(--alte-deep-green-70);">03</span>
+          <div style="margin-top:14px;color:var(--alte-deep-green);"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 Q6 8 9 12 T15 12 T21 12"/></svg></div>
+          <h3 style="font-family:var(--font-display);font-size:22px;font-weight:500;color:var(--alte-deep-green);margin-top:16px;line-height:1.22;">La gestión del presente</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Desarrollamos herramientas para manejar lo que te genera malestar ahora, en tu día a día.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container">
+      <div class="grid-2" style="gap:56px;align-items:center;">
+        <div>
+          <div class="eyebrow">Tarifas y modalidades</div>
+          <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;margin-top:16px;line-height:1.14;letter-spacing:-0.012em;color:var(--alte-deep-green);">
+            Un espacio profesional y cercano, adaptado a tu ritmo.
+          </h2>
+          <p style="margin-top:18px;font-size:17px;line-height:1.7;color:var(--alte-ink);">
+            Atendemos de forma presencial en nuestro despacho y también a través de sesiones online para que el desplazamiento no sea un obstáculo.
+          </p>
+          <p style="margin-top:14px;font-size:15px;line-height:1.65;color:var(--fg-muted);">
+            El primer contacto sirve para resolver tus dudas y explicarte cómo vamos a abordar tu situación específica antes de comenzar el proceso.
+          </p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div class="card" style="background:var(--alte-off-white);padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;">
+            <div>
+              <div style="font-family:var(--font-alt);font-size:11px;letter-spacing:0.18em;color:var(--fg-muted);text-transform:uppercase;">Individual</div>
+              <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);margin-top:6px;">Terapia individual</h3>
+              <p style="font-size:13px;color:var(--fg-muted);margin-top:6px;">Sesión de 60 minutos · online o presencial en Madrid</p>
+            </div>
+            <div style="font-family:var(--font-display);font-size:44px;font-weight:400;color:var(--alte-deep-green);letter-spacing:-0.02em;">60€</div>
+          </div>
+          <div class="card card-deep" style="padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;position:relative;overflow:hidden;">
+            <div style="position:absolute;top:-30px;right:-30px;width:90px;height:45px;background:var(--alte-yellow);border-radius:90px 90px 0 0;opacity:0.95;"></div>
+            <div style="position:relative;">
+              <div style="font-family:var(--font-alt);font-size:11px;letter-spacing:0.18em;color:var(--alte-yellow);text-transform:uppercase;">Pareja</div>
+              <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-off-white);margin-top:6px;">Terapia de pareja</h3>
+              <p style="font-size:13px;color:rgba(251,249,246,0.7);margin-top:6px;">Sesión de 60 minutos · online o presencial en Madrid</p>
+            </div>
+            <div style="font-family:var(--font-display);font-size:44px;font-weight:400;color:var(--alte-off-white);letter-spacing:-0.02em;position:relative;">75€</div>
+          </div>
+          <div style="margin-top:8px;"><a class="btn btn-primary" href="#contacto" data-route="contacto">Reservar sesión</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-beige">
+    <div class="container">
+      <div class="section-title" style="margin-bottom:32px;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">Áreas de trabajo</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Lo que solemos trabajar en consulta</h2>
+      </div>
+      <div class="grid-2" style="margin-top:32px;gap:18px;">
+        <div class="card" style="padding:32px 34px;">
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Terapia para patrones relacionales repetitivos</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Si tienes la sensación de que tus relaciones siguen siempre el mismo guion (dependencia, conflictos que se encienden rápido, dificultad para poner límites), trabajamos contigo para entender qué hay detrás de esa inercia.</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;">
+              <span class="tag">Patrones relacionales repetidos</span>
+              <span class="tag tag-soft">Dependencia emocional</span>
+              <span class="tag">Límites en pareja</span>
+              <span class="tag tag-soft">Miedo a la soledad</span>
+              <span class="tag">Dificultad para soltar vínculos</span>
+          </div>
+          <div style="margin-top:22px;">
+            <a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a>
+          </div>
+        </div>
+        <div class="card" style="padding:32px 34px;">
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Terapia de pareja y comunicación</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Quizá sentís que discutís por lo mismo una y otra vez. O que hay distancia, silencio o reproches que se han ido acumulando. Aquí creamos un espacio para entender qué está pasando debajo, para volver a escucharos y ser un equipo.</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;">
+              <span class="tag">Comunicación</span>
+              <span class="tag tag-soft">Gestión del conflicto</span>
+              <span class="tag">Convivencia</span>
+              <span class="tag tag-soft">Celos e infidelidad</span>
+              <span class="tag">Sexualidad</span>
+              <span class="tag tag-soft">Crianza</span>
+          </div>
+          <div style="margin-top:22px;">
+            <a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a>
+          </div>
+        </div>
+        <div class="card" style="padding:32px 34px;">
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Terapia para heridas familiares y del pasado</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Nadie empieza de cero. A veces lo que vivimos en nuestra familia (roles, dinámicas, conflictos o momentos difíciles) sigue teniendo peso en el presente.</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;">
+              <span class="tag">Conflictos con figuras de apego</span>
+              <span class="tag tag-soft">Roles familiares</span>
+              <span class="tag">Duelos no resueltos</span>
+              <span class="tag tag-soft">Patrones relacionales</span>
+          </div>
+          <div style="margin-top:22px;">
+            <a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a>
+          </div>
+        </div>
+        <div class="card" style="padding:32px 34px;">
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Terapia para rupturas y cambios personales</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Acompañamos procesos de pérdida, duelo e incertidumbre cuando un vínculo importante se rompe.</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;">
+              <span class="tag">Rupturas</span>
+              <span class="tag tag-soft">Pérdidas</span>
+              <span class="tag">Distanciamientos</span>
+              <span class="tag tag-soft">Cambios vitales inesperados</span>
+          </div>
+          <div style="margin-top:22px;">
+            <a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a>
+          </div>
+        </div>
+        <div class="card" style="padding:32px 34px;">
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Terapia para crisis vitales</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Hay etapas y momentos en la vida en los que simplemente sientes que estás al límite. Todo te pesa, te cuesta tomar decisiones y te preguntas si estás donde quieres estar.</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;">
+              <span class="tag">Crisis de identidad</span>
+              <span class="tag tag-soft">Maternidad / paternidad</span>
+              <span class="tag">Cambios laborales</span>
+              <span class="tag tag-soft">Vacío o pérdida de sentido</span>
+              <span class="tag">Valores y prioridades</span>
+          </div>
+          <div style="margin-top:22px;">
+            <a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a>
+          </div>
+        </div>
+        <div class="card" style="padding:32px 34px;">
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);line-height:1.22;">Terapia para procesos de transición y confusión</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">Cambios de etapa, decisiones importantes, un giro laboral… Es normal sentirse desubicad@, muchas dudas, sensación de quedarte parado… Te acompañamos a ordenar qué está pasando.</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;">
+              <span class="tag">Transiciones laborales</span>
+              <span class="tag tag-soft">Decisiones bloqueadas</span>
+              <span class="tag">Vuelta a estudiar</span>
+              <span class="tag tag-soft">Mudanza</span>
+              <span class="tag">Priorizar</span>
+          </div>
+          <div style="margin-top:22px;">
+            <a href="#contacto" data-route="contacto" style="display:inline-flex;align-items:center;gap:8px;font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--alte-deep-green);">Reservar sesión <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12 H19 M14 6 L20 12 L14 18"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-deep" style="text-align:center;">
+    <div class="container container-narrow">
+      <div class="eyebrow" style="color:var(--alte-yellow);">Empieza el proceso</div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(30px,3.6vw,44px);font-weight:400;margin-top:18px;line-height:1.22;color:var(--alte-off-white);letter-spacing:-0.01em;">
+        Si quieres, hablamos. Sin compromiso, para entender qué necesitas y cómo te podemos acompañar.
+      </h2>
+      <div style="margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+        <a class="btn btn-inverse btn-large" href="#contacto" data-route="contacto">Reservar sesión</a>
+        <a class="btn btn-ghost-light btn-large" href="#contacto" data-route="contacto">Escríbenos por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+<!-- /SERVICIOS -->
+
+
+<!-- =====================  BLOG  ===================== -->
+<div id="blog" class="page" data-screen-label="04 Blog">
+  <section class="section section-beige" style="position:relative;overflow:hidden;">
+    <div class="hero-arch-bg soft"></div>
+    <div class="container" style="position:relative;text-align:center;max-width:880px;margin:0 auto;">
+      <div class="eyebrow no-rule">Blog</div>
+      <h1 class="h1-display" style="margin-top:22px;">
+        Escritos sobre <em>vínculos</em>, apego y procesos.
+      </h1>
+      <p class="text-lede" style="margin-top:26px;max-width:580px;margin-left:auto;margin-right:auto;color:var(--alte-ink);">
+        Reflexiones desde la consulta. Sin recetas, sin promesas — solo claridad. <em>El blog se irá publicando próximamente.</em>
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-cream">
+    <div class="container">
+      <div class="grid-2" style="gap:18px;">
+        <article class="card" style="padding:32px;display:flex;gap:24px;align-items:stretch;">
+          <div style="width:110px;flex-shrink:0;background:var(--alte-soft-green);border-radius:4px;display:grid;place-items:center;position:relative;overflow:hidden;">
+            <div style="width:44px;height:22px;background:var(--alte-deep-green);border-radius:44px 44px 0 0;position:absolute;bottom:0;"></div>
+          </div>
+          <div style="flex:1;">
+            <span class="tag tag-soft">Apego</span>
+            <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.22;text-wrap:balance;">Qué significa tener un estilo de apego seguro (y por qué importa en tu día a día)</h3>
+            <div style="display:flex;gap:14px;margin-top:14px;font-size:12px;color:var(--fg-muted);font-family:var(--font-alt);letter-spacing:0.06em;">
+              <span>Próximamente</span><span>·</span><span>8 min de lectura</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:32px;display:flex;gap:24px;align-items:stretch;">
+          <div style="width:110px;flex-shrink:0;background:var(--alte-beige);border-radius:4px;display:grid;place-items:center;position:relative;overflow:hidden;">
+            <div style="width:44px;height:22px;background:var(--alte-deep-green);border-radius:44px 44px 0 0;position:absolute;bottom:0;"></div>
+          </div>
+          <div style="flex:1;">
+            <span class="tag tag-soft">Vínculos</span>
+            <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.22;text-wrap:balance;">Por qué repetimos las mismas relaciones — y cómo empezar a salir de ese guion</h3>
+            <div style="display:flex;gap:14px;margin-top:14px;font-size:12px;color:var(--fg-muted);font-family:var(--font-alt);letter-spacing:0.06em;">
+              <span>Próximamente</span><span>·</span><span>6 min de lectura</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:32px;display:flex;gap:24px;align-items:stretch;">
+          <div style="width:110px;flex-shrink:0;background:var(--alte-yellow-soft);border-radius:4px;display:grid;place-items:center;position:relative;overflow:hidden;">
+            <div style="width:44px;height:22px;background:var(--alte-deep-green);border-radius:44px 44px 0 0;position:absolute;bottom:0;"></div>
+          </div>
+          <div style="flex:1;">
+            <span class="tag tag-soft">Familia</span>
+            <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.22;text-wrap:balance;">Roles que heredamos: cuando lo que aprendiste en casa pesa en el presente</h3>
+            <div style="display:flex;gap:14px;margin-top:14px;font-size:12px;color:var(--fg-muted);font-family:var(--font-alt);letter-spacing:0.06em;">
+              <span>Próximamente</span><span>·</span><span>7 min de lectura</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:32px;display:flex;gap:24px;align-items:stretch;">
+          <div style="width:110px;flex-shrink:0;background:var(--alte-soft-green);border-radius:4px;display:grid;place-items:center;position:relative;overflow:hidden;">
+            <div style="width:44px;height:22px;background:var(--alte-deep-green);border-radius:44px 44px 0 0;position:absolute;bottom:0;"></div>
+          </div>
+          <div style="flex:1;">
+            <span class="tag tag-soft">Crisis</span>
+            <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.22;text-wrap:balance;">Cuando todo cambia: acompañarte en una transición vital</h3>
+            <div style="display:flex;gap:14px;margin-top:14px;font-size:12px;color:var(--fg-muted);font-family:var(--font-alt);letter-spacing:0.06em;">
+              <span>Próximamente</span><span>·</span><span>5 min de lectura</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:32px;display:flex;gap:24px;align-items:stretch;">
+          <div style="width:110px;flex-shrink:0;background:var(--alte-beige);border-radius:4px;display:grid;place-items:center;position:relative;overflow:hidden;">
+            <div style="width:44px;height:22px;background:var(--alte-deep-green);border-radius:44px 44px 0 0;position:absolute;bottom:0;"></div>
+          </div>
+          <div style="flex:1;">
+            <span class="tag tag-soft">Pareja</span>
+            <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.22;text-wrap:balance;">Discutimos por lo mismo: cómo leer un patrón de pareja sin culpar a nadie</h3>
+            <div style="display:flex;gap:14px;margin-top:14px;font-size:12px;color:var(--fg-muted);font-family:var(--font-alt);letter-spacing:0.06em;">
+              <span>Próximamente</span><span>·</span><span>9 min de lectura</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:32px;display:flex;gap:24px;align-items:stretch;">
+          <div style="width:110px;flex-shrink:0;background:var(--alte-yellow-soft);border-radius:4px;display:grid;place-items:center;position:relative;overflow:hidden;">
+            <div style="width:44px;height:22px;background:var(--alte-deep-green);border-radius:44px 44px 0 0;position:absolute;bottom:0;"></div>
+          </div>
+          <div style="flex:1;">
+            <span class="tag tag-soft">Proceso</span>
+            <h3 style="font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.22;text-wrap:balance;">Cómo es la primera sesión en ALTE — qué hacemos, qué te preguntamos</h3>
+            <div style="display:flex;gap:14px;margin-top:14px;font-size:12px;color:var(--fg-muted);font-family:var(--font-alt);letter-spacing:0.06em;">
+              <span>Próximamente</span><span>·</span><span>4 min de lectura</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- /BLOG -->
+
+<!-- =====================  CONTACTO  ===================== -->
+<div id="contacto" class="page" data-screen-label="05 Contacto">
+
+  <section class="section section-beige" style="position:relative;overflow:hidden;padding-bottom:48px;">
+    <div class="hero-arch-bg soft"></div>
+    <div class="container" style="position:relative;text-align:center;max-width:760px;margin:0 auto;">
+      <div class="eyebrow no-rule">Contacto</div>
+      <h1 class="h1-display" style="margin-top:22px;">
+        Estamos aquí para ayudarte. <em>Hablemos.</em>
+      </h1>
+      <p class="text-lede" style="margin-top:24px;max-width:560px;margin-left:auto;margin-right:auto;color:var(--alte-ink);">
+        Dar el primer paso puede generar dudas, pero estoy aquí para que el camino sea lo más sencillo posible. En ALTE valoramos la transparencia desde el minuto uno, por eso te ofrezco diferentes vías para que elijas la que te haga sentir más cómodo.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-tight section-cream">
+    <div class="container">
+      <div class="grid-2" style="gap:16px;">
+        <div class="card" style="padding:36px;background:var(--alte-off-white);">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <span style="color:#25D366;"><svg width="28" height="28" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.9 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.3 1.5h.1c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22c-2 0-4-.5-5.7-1.6l-.4-.2-4 1 1.1-3.9-.3-.4A10 10 0 1126 15c0 5.5-4.5 10-10 10z"/><path d="M21.6 18c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.1-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.5 3.8 6 5.3.8.3 1.5.5 2 .7.8.3 1.5.2 2.1.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.5-.4z"/></svg></span>
+            <div class="eyebrow no-rule">Vía rápida</div>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.2;">Contáctanos por WhatsApp</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">
+            La vía más ágil y directa. Si deseas agendar una sesión, tienes alguna duda puntual o prefieres consultarnos algo breve antes de cerrar tu cita, escríbenos un mensaje. Te responderemos personalmente lo antes posible.
+          </p>
+          <div style="margin-top:22px;">
+            <a class="btn btn-primary" href="https://wa.me/" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.9 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.3 1.5h.1c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22c-2 0-4-.5-5.7-1.6l-.4-.2-4 1 1.1-3.9-.3-.4A10 10 0 1126 15c0 5.5-4.5 10-10 10z"/><path d="M21.6 18c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.1-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.5 3.8 6 5.3.8.3 1.5.5 2 .7.8.3 1.5.2 2.1.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.5-.4z"/></svg>
+              Escríbenos por WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="card card-soft" style="padding:36px;">
+          <div style="display:flex;align-items:center;gap:12px;color:var(--alte-deep-green);">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="1"/><path d="M3 7l9 7 9-7"/></svg>
+            <div class="eyebrow no-rule">Cita programada</div>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.2;">Formulario de contacto</h3>
+          <p style="font-size:15px;line-height:1.65;color:var(--alte-ink);margin-top:12px;">
+            Si lo prefieres, envíanos tus datos en el formulario y nos pondremos en contacto en un plazo máximo de 24–48 horas laborables.
+          </p>
+          <div style="margin-top:22px;">
+            <a class="btn btn-secondary" href="#contact-form-anchor">Ir al formulario</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-paper">
+    <div class="container" style="max-width:820px;margin:0 auto;">
+      <a id="contact-form-anchor" style="display:block;position:relative;top:-100px;"></a>
+      <div class="section-title" style="margin-bottom:32px;">
+        <div style="margin-bottom:16px;"><div class="eyebrow">Formulario</div></div>
+        <h2 style="font-family:var(--font-display);font-size:var(--fs-h2);font-weight:400;letter-spacing:-0.012em;line-height:1.12;color:var(--alte-deep-green);">Cuéntame qué te trae aquí.</h2>
+        <p class="section-lede" style="margin-top:16px;">Toda la información es confidencial. Solo se usará para gestionar nuestro contacto inicial.</p>
+      </div>
+      <div id="form-success" class="card" style="display:none;padding:40px;background:var(--alte-soft-green-20);margin-top:24px;text-align:center;">
+        <div style="width:64px;height:32px;background:var(--alte-yellow);border-radius:64px 64px 0 0;margin:0 auto 22px;"></div>
+        <h3 style="font-family:var(--font-display);font-size:26px;font-weight:500;color:var(--alte-deep-green);">Gracias por escribirnos.</h3>
+        <p style="font-size:16px;line-height:1.65;color:var(--alte-ink);margin-top:14px;">Hemos recibido tu mensaje. Te contactaremos en un plazo máximo de 24–48 horas laborables.</p>
+      </div>
+      <form id="contact-form" class="card" style="padding:40px;background:var(--alte-off-white);margin-top:24px;">
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Nombre completo</label>
+            <input id="name" type="text" placeholder="Pilar Castillo">
+            <div class="hint">Para saber cómo dirigirnos a ti.</div>
+          </div>
+          <div class="field">
+            <label for="email">Correo electrónico</label>
+            <input id="email" type="email" placeholder="tu@correo.com">
+            <div class="hint">Necesario para responderte por esta vía.</div>
+          </div>
+          <div class="field field-full">
+            <label for="phone">Número de teléfono</label>
+            <input id="phone" type="tel" placeholder="+34 600 00 00 00">
+            <div class="hint">Imprescindible para contacto por WhatsApp o llamada.</div>
+          </div>
+          <div class="field field-full">
+            <label>Modalidad de interés</label>
+            <div class="check-row-inline" style="padding-top:4px;">
+              <span class="check-row" data-toggle="online" style="cursor:pointer;">
+                <span class="check-box" data-on="false">
+                  <svg class="check-tick" width="11" height="11" viewBox="0 0 10 10"><path d="M2 5l2 2 4-4" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                Terapia online
+              </span>
+              <span class="check-row" data-toggle="presencial" style="cursor:pointer;">
+                <span class="check-box" data-on="false">
+                  <svg class="check-tick" width="11" height="11" viewBox="0 0 10 10"><path d="M2 5l2 2 4-4" stroke="white" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                Terapia presencial (Madrid)
+              </span>
+            </div>
+          </div>
+          <div class="field field-full">
+            <label for="message">Tu mensaje · motivo de consulta</label>
+            <textarea id="message" placeholder="Cuéntame brevemente qué te ha traído aquí. No hace falta detalle, lo justo para entender por dónde empezar."></textarea>
+          </div>
+          <div class="field field-full">
+            <label>¿Cómo prefieres que te contacte inicialmente?</label>
+            <div class="check-group" style="padding-top:4px;" data-radiogroup="canal">
+              <span class="check-row" data-radio="whatsapp" style="cursor:pointer;">
+                <span class="radio-dot" data-on="true" style="width:16px;height:16px;border-radius:50%;border:1.5px solid var(--alte-deep-green);display:inline-grid;place-items:center;background:var(--alte-deep-green);"><span class="radio-fill" style="width:6px;height:6px;border-radius:50%;background:var(--alte-yellow);"></span></span>
+                WhatsApp
+              </span>
+              <span class="check-row" data-radio="email" style="cursor:pointer;">
+                <span class="radio-dot" data-on="false" style="width:16px;height:16px;border-radius:50%;border:1.5px solid var(--alte-deep-green);display:inline-grid;place-items:center;background:var(--alte-off-white);"><span class="radio-fill" style="width:6px;height:6px;border-radius:50%;background:var(--alte-yellow);"></span></span>
+                Correo electrónico
+              </span>
+              <span class="check-row" data-radio="call" style="cursor:pointer;">
+                <span class="radio-dot" data-on="false" style="width:16px;height:16px;border-radius:50%;border:1.5px solid var(--alte-deep-green);display:inline-grid;place-items:center;background:var(--alte-off-white);"><span class="radio-fill" style="width:6px;height:6px;border-radius:50%;background:var(--alte-yellow);"></span></span>
+                Llamada telefónica
+              </span>
+            </div>
+          </div>
+          <div class="field field-full" style="margin-top:14px;">
+            <button type="submit" class="btn btn-primary btn-large">Enviar formulario</button>
+            <div class="hint" style="margin-top:14px;">Al enviar este formulario, confirmas que aceptas la Política de Privacidad. Tus datos se tratarán con absoluta confidencialidad y solo se usarán para gestionar nuestro contacto inicial.</div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section-tight section-soft">
+    <div class="container">
+      <div class="grid-2" style="gap:32px;align-items:stretch;">
+        <div class="card" style="background:var(--alte-off-white);padding:36px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="eyebrow">Consulta presencial</div>
+          <h3 style="font-family:var(--font-display);font-size:24px;font-weight:500;color:var(--alte-deep-green);margin-top:14px;line-height:1.22;">Calle Maiquez 21, 1°4</h3>
+          <p style="font-size:16px;color:var(--alte-ink);margin-top:6px;">28009 Madrid · Barrio de Goya</p>
+          <div style="display:flex;gap:14px;margin-top:22px;color:var(--fg-muted);font-size:14px;align-items:center;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-7.5-7-12a7 7 0 1 1 14 0c0 4.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg> Metro Goya · 5 min
+          </div>
+          <div style="display:flex;gap:14px;margin-top:8px;color:var(--fg-muted);font-size:14px;align-items:center;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8 V12 L15 14"/></svg> Lun–Vie · 9:00–20:00
+          </div>
+          <div style="margin-top:22px;"><a class="btn btn-secondary" href="https://maps.google.com/?q=Calle+Maiquez+21+Madrid" target="_blank" rel="noopener">Cómo llegar</a></div>
+        </div>
+        <div style="background:var(--alte-soft-green);border-radius:4px;border:1px solid var(--border-hair);position:relative;overflow:hidden;min-height:280px;">
+          <svg viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%;">
+            <rect width="400" height="280" fill="#E2EFEE"/>
+            <path d="M0 80 H400 M0 160 H400 M0 220 H400 M100 0 V280 M200 0 V280 M300 0 V280" stroke="#C5DFDD" stroke-width="2"/>
+            <path d="M0 130 Q120 110 200 140 T400 130" stroke="#FBF9F6" stroke-width="18" fill="none"/>
+            <path d="M0 130 Q120 110 200 140 T400 130" stroke="#4D767E" stroke-width="1" fill="none"/>
+          </svg>
+          <div style="position:absolute;left:52%;top:44%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;">
+            <div style="background:var(--alte-deep-green);color:white;padding:8px 14px;border-radius:4px;font-family:var(--font-body);font-size:13px;font-weight:500;box-shadow:0 4px 12px rgba(0,0,0,0.18);">ALTE Psicología</div>
+            <div style="width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:10px solid var(--alte-deep-green);"></div>
+            <div style="width:14px;height:14px;border-radius:50%;background:var(--alte-yellow);border:3px solid var(--alte-deep-green);margin-top:-2px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight section-paper">
+    <div class="container container-narrow" style="text-align:center;">
+      <div class="divider-arch"></div>
+      <p style="margin-top:24px;font-family:var(--font-display);font-size:22px;line-height:1.4;color:var(--alte-deep-green);font-style:italic;text-wrap:balance;">
+        Recuerda que el paso más importante es el primero: decidir que tu historia merece ser escuchada.
+      </p>
+    </div>
+  </section>
+
+</div>
+<!-- /CONTACTO -->
+
+</main>
+
+<!-- =====================  FOOTER  ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="assets/logo-03-cropped.png" alt="ALTE Psicología" style="height:56px;"></div>
+        <p class="footer-tag">Psicoterapia presencial en Madrid y online para adultos, parejas y adolescentes.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio" data-route="inicio">Inicio</a></li>
+          <li><a href="#sobre-mi" data-route="sobre-mi">Sobre mí</a></li>
+          <li><a href="#servicios" data-route="servicios">Servicios</a></li>
+          <li><a href="#blog" data-route="blog">Blog</a></li>
+          <li><a href="#contacto" data-route="contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Calle Maiquez 21, 1°4</li>
+          <li>28009 Madrid</li>
+          <li>WhatsApp · +34 600 00 00 00</li>
+          <li>hola@altepsicologia.com</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Aviso legal</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 ALTE Psicología · Pilar Castillo, psicóloga general sanitaria</span>
+      <span>Madrid · Online</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FAB WhatsApp -->
+<a class="fab-wa" href="https://wa.me/" target="_blank" rel="noopener" title="Escríbenos por WhatsApp" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.9 6.5L4 29l7.7-2c1.8 1 3.9 1.5 6.3 1.5h.1c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22c-2 0-4-.5-5.7-1.6l-.4-.2-4 1 1.1-3.9-.3-.4A10 10 0 1126 15c0 5.5-4.5 10-10 10z"/><path d="M21.6 18c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7.1-.1.3-.4.5-.6.1-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.5 3.8 6 5.3.8.3 1.5.5 2 .7.8.3 1.5.2 2.1.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.5-.4z"/></svg>
+</a>
+
+<script>
+(function () {
+  var ROUTES = ["inicio", "sobre-mi", "servicios", "blog", "contacto"];
+  var DEFAULT = "inicio";
+
+  function currentRoute() {
+    var h = (window.location.hash || "").replace(/^#/, "");
+    return ROUTES.indexOf(h) >= 0 ? h : DEFAULT;
+  }
+
+  function show(route) {
+    ROUTES.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      if (id === route) el.classList.add("is-active");
+      else el.classList.remove("is-active");
+    });
+    // mark active nav links
+    var links = document.querySelectorAll("[data-route]");
+    for (var i = 0; i < links.length; i++) {
+      var r = links[i].getAttribute("data-route");
+      if (r === route) links[i].classList.add("is-active");
+      else links[i].classList.remove("is-active");
+    }
+    // Tag main for telemetry-style screen labels
+    var main = document.querySelector("main");
+    if (main) main.setAttribute("data-screen-label", route);
+    // Page change: scroll to top instantly (no smooth scroll, behave like a real page load)
+    window.scrollTo(0, 0);
+    // Update document title for accessibility / browser tab
+    var titles = {
+      "inicio":    "ALTE Psicología — Psicoterapia en Madrid y online",
+      "sobre-mi":  "Sobre mí — Pilar Castillo · ALTE Psicología",
+      "servicios": "Servicios — ALTE Psicología",
+      "blog":      "Blog — ALTE Psicología",
+      "contacto":  "Contacto — ALTE Psicología"
+    };
+    if (titles[route]) document.title = titles[route];
+  }
+
+  // Active nav link styling — only on main nav links
+  function applyActiveClassToNav(route) {
+    var navLinks = document.querySelectorAll(".header-nav .nav-link");
+    for (var i = 0; i < navLinks.length; i++) {
+      var r = navLinks[i].getAttribute("data-route");
+      if (r === route) navLinks[i].classList.add("is-active");
+      else navLinks[i].classList.remove("is-active");
+    }
+  }
+
+  function route() {
+    var r = currentRoute();
+    show(r);
+    applyActiveClassToNav(r);
+  }
+
+  // Initial render
+  route();
+  window.addEventListener("hashchange", route);
+
+  // FAQ accordion
+  document.querySelectorAll(".faq-item").forEach(function (item) {
+    item.addEventListener("click", function () {
+      item.classList.toggle("open");
+    });
+  });
+
+  // Contact form: checkbox toggles
+  document.querySelectorAll("[data-toggle]").forEach(function (row) {
+    row.addEventListener("click", function () {
+      var box = row.querySelector(".check-box");
+      var on = box.getAttribute("data-on") === "true";
+      box.setAttribute("data-on", on ? "false" : "true");
+    });
+  });
+
+  // Contact form: radio group
+  document.querySelectorAll("[data-radiogroup]").forEach(function (group) {
+    group.querySelectorAll("[data-radio]").forEach(function (row) {
+      row.addEventListener("click", function () {
+        group.querySelectorAll(".radio-dot").forEach(function (d) { d.setAttribute("data-on", "false"); });
+        var dot = row.querySelector(".radio-dot");
+        if (dot) dot.setAttribute("data-on", "true");
+      });
+    });
+  });
+
+  // Contact form: submit
+  var form = document.getElementById("contact-form");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      form.style.display = "none";
+      var ok = document.getElementById("form-success");
+      if (ok) ok.style.display = "block";
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
